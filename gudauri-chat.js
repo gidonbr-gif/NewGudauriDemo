@@ -72,10 +72,10 @@
       id: 'apartments',
       kw: ['דירה', 'דירות', 'לינה', 'מלון', 'חדר', 'לילה', 'ללילה', 'מחיר ללילה', 'apartment', 'apartments', 'accommodation', 'room', 'stay', 'hotel', 'sleep', 'night', 'апартамент', 'квартир', 'жиль', 'отел', 'ночь', 'проживан', 'აპარტამენტ', 'ბინა', 'განთავსება', 'სასტუმრო', 'ღამეში'],
       ans: {
-        he: 'יש לנו שש דירות פרמיום בניו גודאורי, כולן 50–100 מ׳ מהגונדולה: F2 Duplex (130 מ״ר, 4 חדרי שינה + סאונה), Atrium (סטודיו עם בריכה וספא בבניין), Suits, שני לופטים ו-Suite Block 5. מחירים החל מ-₪370 ללילה, הזמנה ישירה בלי עמלות פלטפורמה וביטול חינם עד 48 שעות לפני הגעה.',
-        en: 'We offer six premium apartments in New Gudauri, all 50–100 m from the gondola: F2 Duplex (130 m², 4 bedrooms + sauna), Atrium (studio with pool & spa in the building), Suits, two lofts and Suite Block 5. Prices from ₪370/night, direct booking with no platform fees and free cancellation up to 48 hours before arrival.',
-        ru: 'У нас шесть премиальных апартаментов в Новом Гудаури, все в 50–100 м от гондолы: F2 Duplex (130 м², 4 спальни + сауна), Atrium (студия с бассейном и спа в здании), Suits, два лофта и Suite Block 5. Цены от ₪370/ночь, прямое бронирование без комиссий и бесплатная отмена за 48 часов до заезда.',
-        ge: 'გვაქვს ექვსი პრემიუმ აპარტამენტი ახალ გუდაურში, ყველა გონდოლიდან 50–100 მეტრში: F2 Duplex (130 მ², 4 საძინებელი + საუნა), Atrium (სტუდიო აუზითა და სპათი შენობაში), Suits, ორი ლოფტი და Suite Block 5. ფასები ₪370-დან ღამეში, პირდაპირი ჯავშანი საკომისიოს გარეშე, უფასო გაუქმება ჩამოსვლამდე 48 საათით ადრე.'
+        he: 'יש לנו שש דירות פרמיום בניו גודאורי, כולן 50–100 מ׳ מהגונדולה: F2 Duplex (130 מ״ר, 4 חדרי שינה + סאונה), Atrium (סטודיו עם בריכה וספא בבניין), Suits, שני לופטים ו-Suite Block 5. מחירים החל מ-₪370 ללילה, הזמנה ישירה בלי עמלות פלטפורמה וביטול חינם עד שבועיים לפני הגעה.',
+        en: 'We offer six premium apartments in New Gudauri, all 50–100 m from the gondola: F2 Duplex (130 m², 4 bedrooms + sauna), Atrium (studio with pool & spa in the building), Suits, two lofts and Suite Block 5. Prices from ₪370/night, direct booking with no platform fees and free cancellation up to 2 weeks before arrival.',
+        ru: 'У нас шесть премиальных апартаментов в Новом Гудаури, все в 50–100 м от гондолы: F2 Duplex (130 м², 4 спальни + сауна), Atrium (студия с бассейном и спа в здании), Suits, два лофта и Suite Block 5. Цены от ₪370/ночь, прямое бронирование без комиссий и бесплатная отмена за 2 недели до заезда.',
+        ge: 'გვაქვს ექვსი პრემიუმ აპარტამენტი ახალ გუდაურში, ყველა გონდოლიდან 50–100 მეტრში: F2 Duplex (130 მ², 4 საძინებელი + საუნა), Atrium (სტუდიო აუზითა და სპათი შენობაში), Suits, ორი ლოფტი და Suite Block 5. ფასები ₪370-დან ღამეში, პირდაპირი ჯავშანი საკომისიოს გარეშე, უფასო გაუქმება ჩამოსვლამდე 2 კვირით ადრე.'
       },
       links: [{ t: { he: 'לכל הדירות ←', en: 'View all apartments →', ru: 'Все апартаменты →', ge: 'ყველა აპარტამენტი →' }, href: 'lina.html#apartments' }]
     },
@@ -94,10 +94,10 @@
       id: 'booking',
       kw: ['הזמנה', 'להזמין', 'תשלום', 'ביטול', 'מקדמה', 'כרטיס אשראי', 'book', 'booking', 'reserve', 'payment', 'pay', 'cancel', 'cancellation', 'deposit', 'credit card', 'брониров', 'оплат', 'отмен', 'депозит', 'карт', 'ჯავშ', 'გადახდა', 'გაუქმება'],
       ans: {
-        he: 'ההזמנה ישירה ומאובטחת — בלי עמלות פלטפורמה. משלמים אונליין בסליקה מאובטחת (Cardcom) או מתאמים בוואטסאפ. ביטול חינם עד 48 שעות לפני ההגעה. בהשכרת ציוד משלמים מקדמה של 10% בלבד והיתרה בחנות.',
-        en: 'Booking is direct and secure — no platform fees. Pay online via secure checkout (Cardcom) or arrange everything on WhatsApp. Free cancellation up to 48 hours before arrival. For equipment rental you pay only a 10% deposit, the rest at the shop.',
-        ru: 'Бронирование прямое и безопасное — без комиссий платформ. Оплата онлайн через защищённый шлюз (Cardcom) или через WhatsApp. Бесплатная отмена за 48 часов до заезда. За прокат снаряжения — только 10% депозит, остальное в магазине.',
-        ge: 'ჯავშანი პირდაპირი და უსაფრთხოა — პლატფორმის საკომისიოს გარეშე. გადახდა ონლაინ დაცული სისტემით (Cardcom) ან WhatsApp-ით. უფასო გაუქმება ჩამოსვლამდე 48 საათით ადრე. აღჭურვილობაზე იხდით მხოლოდ 10% ავანსს, დანარჩენს — მაღაზიაში.'
+        he: 'ההזמנה ישירה ומאובטחת — בלי עמלות פלטפורמה. משלמים אונליין בסליקה מאובטחת (Cardcom) או מתאמים בוואטסאפ. ביטול חינם עד שבועיים לפני ההגעה. בהשכרת ציוד משלמים מקדמה של 10% בלבד והיתרה בחנות.',
+        en: 'Booking is direct and secure — no platform fees. Pay online via secure checkout (Cardcom) or arrange everything on WhatsApp. Free cancellation up to 2 weeks before arrival. For equipment rental you pay only a 10% deposit, the rest at the shop.',
+        ru: 'Бронирование прямое и безопасное — без комиссий платформ. Оплата онлайн через защищённый шлюз (Cardcom) или через WhatsApp. Бесплатная отмена за 2 недели до заезда. За прокат снаряжения — только 10% депозит, остальное в магазине.',
+        ge: 'ჯავშანი პირდაპირი და უსაფრთხოა — პლატფორმის საკომისიოს გარეშე. გადახდა ონლაინ დაცული სისტემით (Cardcom) ან WhatsApp-ით. უფასო გაუქმება ჩამოსვლამდე 2 კვირით ადრე. აღჭურვილობაზე იხდით მხოლოდ 10% ავანსს, დანარჩენს — მაღაზიაში.'
       },
       links: [{ t: { he: 'להזמנת דירה ←', en: 'Book an apartment →', ru: 'Забронировать →', ge: 'დაჯავშნა →' }, href: 'lina.html#apartments' }]
     },
